@@ -1,0 +1,26 @@
+{
+  "sessionId": "e1000000-0000-0000-0000-000000000001",
+  "projectHash": "eps",
+  "startTime": "2031-01-17T10:00:00.000Z",
+  "messages": [
+    {
+      "id": "e1-u1",
+      "timestamp": "2031-01-17T10:00:00.000Z",
+      "type": "user",
+      "content": "Write the docs"
+    },
+    {
+      "id": "e1-g1",
+      "timestamp": "2031-01-17T10:01:00.000Z",
+      "type": "gemini",
+      "content": "Writing.",
+      "model": "gemini-x"
+    },
+    {
+      "id": "e1-e1",
+      "timestamp": "2031-01-17T10:05:00.000Z",
+      "type": "error",
+      "content": "You have exhausted your daily quota"
+    }
+  ]
+}

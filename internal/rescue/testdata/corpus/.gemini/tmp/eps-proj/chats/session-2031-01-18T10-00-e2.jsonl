@@ -1,0 +1,4 @@
+{"sessionId":"e1000000-0000-0000-0000-000000000002","projectHash":"eps","startTime":"2031-01-18T10:00:00.000Z"}
+{"id":"e2-u1","timestamp":"2031-01-18T10:00:00.000Z","type":"user","content":[{"text":"Review it"}]}
+{"id":"e2-bad","timestamp":
+{"id":"e2-g1","timestamp":"2031-01-18T10:02:00.000Z","type":"gemini","content":"Reviewed.","model":"gemini-x"}

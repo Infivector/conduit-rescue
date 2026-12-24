@@ -1,0 +1,18 @@
+Last 30 days on this machine
+
+  Agent         Sessions   Usage limits   Cut off mid-task   Locked out
+  Claude Code         30              3                  3     6 h 00 m
+
+  Claude Code usage limits by model: Fable 2 and Opus 1.
+  Also seen: 2 short rate limits and 2 billing stops. Not counted above.
+  Not read in this version: Hermes Agent and OpenCode.
+
+Hit a usage limit 3 times. 3 sessions were cut off mid-task.
+Locked out for 6 h 00 m in all. That includes nights: it runs from each stop to
+the reset time the agent gave, or to the next reply when one came sooner.
+
+See the sessions cut off mid-task: conduit-rescue list
+Read from the session logs on this machine. Nothing was sent over the network.
+
+Switch agents mid-task without the terminal: Conduit,
+infivector.com/products/conduit

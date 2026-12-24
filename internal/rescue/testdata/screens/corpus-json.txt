@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "days": 30,
+  "since": "2030-12-21T12:00:00Z",
+  "now": "2031-01-20T12:00:00Z",
+  "zone": "Asia/Kolkata",
+  "agents": [
+    {
+      "agent": "claude-code",
+      "name": "Claude Code",
+      "source": 1,
+      "status": "counted",
+      "sessions": 16,
+      "unreadable_files": 0,
+      "odd_lines": 4,
+      "untimed": 1,
+      "limit_lines": 8,
+      "limit_lines_with_reset": 7,
+      "limits": [
+        {
+          "start": "2031-01-10T15:05:00Z",
+          "reset": "2031-01-10T18:00:00Z",
+          "window": "seven_day_overage_included",
+          "model": "fable",
+          "lines": 2,
+          "minutes_to_reset": 175,
+          "reply_before_reset": true
+        },
+        {
+          "start": "2031-01-12T17:00:00Z",
+          "reset": "2031-01-12T20:30:00Z",
+          "window": "seven_day_overage_included",
+          "model": "fable",
+          "lines": 1,
+          "minutes_to_reset": 210,
+          "reply_before_reset": true
+        },
+        {
+          "start": "2031-01-13T06:00:00Z",
+          "reset": "2031-01-13T08:00:00Z",
+          "window": "seven_day_overage_included",
+          "model": "fable",
+          "lines": 1,
+          "minutes_to_reset": 120,
+          "reply_before_reset": false
+        },
+        {
+          "start": "2031-01-14T08:05:00Z",
+          "reset": "2031-01-14T12:00:00Z",
+          "window": "seven_day_overage_included",
+          "model": "fable",
+          "lines": 1,
+          "minutes_to_reset": 235,
+          "reply_before_reset": false
+        },
+        {
+          "start": "2031-01-16T10:00:00Z",
+          "reset": "2031-01-16T15:30:00Z",
+          "window": "",
+          "model": "fable",
+          "lines": 1,
+          "minutes_to_reset": 330,
+          "reply_before_reset": false
+        },
+        {
+          "start": "2031-01-19T12:00:00Z",
+          "reset": "2031-01-26T12:00:00Z",
+          "window": "seven_day",
+          "model": "fable",
+          "lines": 2,
+          "minutes_to_reset": 10080,
+          "reply_before_reset": false
+        }
+      ],
+      "episodes": 6,
+      "lockout": {
+        "spans": 7,
+        "ended_early": 3,
+        "after_merging": 6,
+        "minutes": 2270,
+        "minutes_same_day": 830,
+        "minutes_message_day": 830
+      },
+      "cut_off": {
+        "sessions": 7,
+        "stops": 7,
+        "picked_up": 3,
+        "never_picked_up": 4
+      },
+      "other_errors": {
+        "billing": 1,
+        "other": 2,
+        "overload": 1,
+        "rate_limit": 1
+      },
+      "logs_start": null
+    },
+    {
+      "agent": "claude-code",
+      "name": "Claude Code",
+      "source": 2,
+      "status": "counted",
+      "sessions": 1,
+      "unreadable_files": 0,
+      "odd_lines": 0,
+      "untimed": 0,
+      "limit_lines": 0,
+      "limit_lines_with_reset": 0,
+      "limits": [],
+      "episodes": 0,
+      "lockout": {
+        "spans": 0,
+        "ended_early": 0,
+        "after_merging": 0,
+        "minutes": 0,
+        "minutes_same_day": 0,
+        "minutes_message_day": 0
+      },
+      "cut_off": {
+        "sessions": 0,
+        "stops": 0,
+        "picked_up": 0,
+        "never_picked_up": 0
+      },
+      "other_errors": {},
+      "logs_start": "2031-01-10T15:30:00Z"
+    },
+    {
+      "agent": "codex",
+      "name": "Codex",
+      "source": 1,
+      "status": "counted",
+      "sessions": 2,
+      "unreadable_files": 0,
+      "odd_lines": 0,
+      "untimed": 0,
+      "limit_lines": 1,
+      "limit_lines_with_reset": 1,
+      "limits": [
+        {
+          "start": "2031-01-15T10:05:00Z",
+          "reset": "2031-01-15T13:05:00Z",
+          "window": "",
+          "model": "",
+          "lines": 1,
+          "minutes_to_reset": 180,
+          "reply_before_reset": true
+        }
+      ],
+      "episodes": 1,
+      "lockout": {
+        "spans": 1,
+        "ended_early": 1,
+        "after_merging": 1,
+        "minutes": 145,
+        "minutes_same_day": 145,
+        "minutes_message_day": 116
+      },
+      "cut_off": {
+        "sessions": 1,
+        "stops": 1,
+        "picked_up": 0,
+        "never_picked_up": 1
+      },
+      "other_errors": {},
+      "snapshots": {
+        "reached_type": 1,
+        "spend_control": 0,
+        "windows_spent": 1
+      },
+      "logs_start": "2031-01-05T09:01:00Z"
+    }
+  ],
+  "not_read": [
+    "hermes",
+    "opencode"
+  ]
+}

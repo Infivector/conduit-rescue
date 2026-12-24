@@ -1,0 +1,2 @@
+{"timestamp":"2031-01-15T11:00:00Z","type":"session_meta","payload":{"id":"d1000000-0000-0000-0000-000000000002","cwd":"/work/delta2","originator":"codex_cli_rs","source":{"subagent":{"other":"review"}}}}
+{"timestamp":"2031-01-15T11:05:00Z","type":"event_msg","payload":{"type":"error","message":"You've hit your usage limit.","codex_error_info":"usage_limit_exceeded"}}

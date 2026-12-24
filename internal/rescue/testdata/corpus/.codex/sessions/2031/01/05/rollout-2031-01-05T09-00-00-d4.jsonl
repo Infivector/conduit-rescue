@@ -1,0 +1,2 @@
+{"timestamp":"2031-01-05T09:00:00Z","type":"session_meta","payload":{"id":"d1000000-0000-0000-0000-000000000004","cwd":"/work/delta4","originator":"codex_cli_rs","source":{"subagent":{"other":"review"}}}}
+{"timestamp":"2031-01-05T09:01:00Z","type":"event_msg","payload":{"type":"item_completed","item":{"type":"AgentMessage","content":[{"type":"text","text":"A made-up subagent reply with no error."}]}}}

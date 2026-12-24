@@ -1,0 +1,17 @@
+Continue this session in Claude Code
+
+  From       Codex
+  Folder     /work/delta1
+  Stopped    Wed 15 Jan 15:35
+  Handover   ~/.cache/conduit-rescue/handovers/handover-20310120-120000-0a1b2c3d
+
+Claude Code will read a record of the earlier conversation, so that text goes to
+Claude Code's provider.
+Known secret shapes were removed from the record. This cannot catch every
+secret.
+This command deletes handover files older than 7 days the next time you continue
+a session in another agent.
+
+The command, to paste into a terminal yourself:
+
+  cd -- /work/delta1 && claude --session-id 00000000-0000-4000-8000-000000000001 --add-dir="$HOME"/.cache/conduit-rescue/handovers/handover-20310120-120000-0a1b2c3d 'This task has a handover at '"$HOME"'/.cache/conduit-rescue/handovers/handover-20310120-120000-0a1b2c3d/handover.md and a full conversation record at '"$HOME"'/.cache/conduit-rescue/handovers/handover-20310120-120000-0a1b2c3d/conversation-full.md. They hold the goal and any earlier agent sessions. Read the handover first, then continue from where the work stands. Ask me if anything is unclear.'

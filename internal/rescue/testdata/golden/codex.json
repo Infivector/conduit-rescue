@@ -1,0 +1,66 @@
+[
+  {
+    "config_dir": ".codex",
+    "report": {
+      "agent": "codex",
+      "status": "counted",
+      "files": {
+        "listed": 4,
+        "first_pass": 1,
+        "second_pass": 1,
+        "sidechains": 2,
+        "skipped": 0
+      },
+      "odd_lines": 0,
+      "untimed": 0,
+      "limit_lines": 1,
+      "limit_lines_with_reset": 1,
+      "limits": [
+        {
+          "start": "2031-01-15T10:05:00Z",
+          "reset": "2031-01-15T13:05:00Z",
+          "window": "",
+          "model": "",
+          "lines": 1,
+          "minutes_to_reset": 180,
+          "reply_before_reset": true
+        }
+      ],
+      "episodes": 1,
+      "lockout": {
+        "spans": 1,
+        "ended_early": 1,
+        "after_merging": 1,
+        "minutes": 145,
+        "minutes_same_day": 145,
+        "minutes_message_day": 116
+      },
+      "cut_off": {
+        "cut_off": 1,
+        "picked_up": 0,
+        "never_picked_up": 1
+      },
+      "cut_off_sessions": [
+        {
+          "at": "2031-01-15T10:05:00Z",
+          "limit": 0,
+          "picked_up": false
+        }
+      ],
+      "other_errors": {},
+      "snapshots": {
+        "reached_type": 1,
+        "spend_control": 0,
+        "windows_spent": 1
+      },
+      "logs_start": "2031-01-05T09:01:00Z"
+    },
+    "cut_off_sessions": [
+      {
+        "file": ".codex/sessions/2031/01/15/rollout-2031-01-15T10-00-00-d1.jsonl",
+        "session_ref": "d1000000-0000-0000-0000-000000000001",
+        "work_dir": "/work/delta1"
+      }
+    ]
+  }
+]

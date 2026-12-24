@@ -1,0 +1,17 @@
+{
+  "name": "conduit-rescue",
+  "version": "0.1.2",
+  "description": "Shows the usage limits and the locked out time of the last 30 days, read from the session logs on this machine, then continues a task a limit cut off in the same agent or another one. Runs the conduit-rescue command on this machine, which sends nothing over the network.",
+  "author": {
+    "name": "Infivector"
+  },
+  "homepage": "https://github.com/Infivector/conduit-rescue",
+  "repository": "https://github.com/Infivector/conduit-rescue",
+  "license": "Apache-2.0",
+  "keywords": [
+    "usage limits",
+    "rate limits",
+    "session logs",
+    "resume"
+  ]
+}

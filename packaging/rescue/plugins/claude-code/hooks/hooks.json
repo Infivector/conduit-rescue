@@ -1,0 +1,17 @@
+{
+  "description": "When a turn ends on a usage limit, shows one line as a desktop notification saying how to continue in another agent, in terminals that show notifications. Runs conduit-rescue only when it is installed, reads only the event and needs no reply from the model.",
+  "hooks": {
+    "StopFailure": [
+      {
+        "matcher": "rate_limit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "command -v conduit-rescue >/dev/null 2>&1 && conduit-rescue hook claude-code; exit 0",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

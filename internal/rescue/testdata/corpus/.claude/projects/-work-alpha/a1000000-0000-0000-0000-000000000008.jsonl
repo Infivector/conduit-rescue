@@ -1,0 +1,2 @@
+{"type":"user","uuid":"a8-u1","timestamp":"2031-01-17T08:55:00Z","cwd":"/work/alpha","sessionId":"x","message":{"role":"user","content":"Midweek task"}}
+{"type":"assistant","uuid":"a8-a1","timestamp":"2031-01-17T09:00:00Z","message":{"role":"assistant","model":"claude-fable-5-2","content":[{"type":"text","text":"Midweek answer."}]}}

@@ -1,0 +1,17 @@
+Cut off mid-task in the last 30 days, newest first
+
+  #  Key     Agent          Folder       Stopped           Resets
+  1  2rbju3  Claude Code 1  beta (gone)  Sun 19 Jan 18:30  Sun 26 Jan 17:30
+     Weekly work
+  2  axgcnm  Claude Code 1  beta (gone)  Thu 16 Jan 15:30  passed
+     Text only limit
+  3  5ofrvf  Codex          delta1       Wed 15 Jan 15:35  passed
+     Add the endpoint
+  4  6cyxff  Claude Code 1  beta (gone)  Sun 12 Jan 22:30  passed
+     Morning task
+  5  d7qcoo  Claude Code 1  alpha        Fri 10 Jan 20:35  passed
+     Add the login page
+
+2 sessions can be continued.
+3 sessions have a folder that is gone or not known.
+3 sessions picked up again later are not shown. Add --all to see them.

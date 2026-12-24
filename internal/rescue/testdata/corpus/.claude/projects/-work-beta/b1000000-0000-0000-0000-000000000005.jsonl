@@ -1,0 +1,2 @@
+{"type":"user","uuid":"b5-u1","timestamp":"2031-01-16T09:50:00Z","cwd":"/work/beta","sessionId":"x","message":{"role":"user","content":"Text only limit"}}
+{"type":"assistant","uuid":"b5-l1","timestamp":"2031-01-16T10:00:00Z","isApiErrorMessage":true,"error":"rate_limit","apiErrorStatus":429,"message":{"role":"assistant","model":"<synthetic>","content":[{"type":"text","text":"You've hit your Fable limit \u00b7 resets 9pm (Asia/Kolkata)"}]}}

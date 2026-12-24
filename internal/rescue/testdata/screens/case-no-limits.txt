@@ -1,0 +1,14 @@
+Last 30 days on this machine
+
+  Agent         Sessions   Usage limits   Cut off mid-task   Locked out
+  Claude Code         12              0                  0            0
+  Codex                3              0                  0            0
+
+  Not read in this version: Hermes Agent and OpenCode.
+
+No usage limits in the last 30 days for Claude Code and Codex.
+
+Read from the session logs on this machine. Nothing was sent over the network.
+
+Switch agents mid-task without the terminal: Conduit,
+infivector.com/products/conduit

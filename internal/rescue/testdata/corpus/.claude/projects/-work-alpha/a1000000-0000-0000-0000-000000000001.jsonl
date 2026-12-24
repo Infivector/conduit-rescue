@@ -1,0 +1,9 @@
+{"type":"summary","summary":"made-up summary","leafUuid":"x"}
+{"type":"user","uuid":"a1-u1","timestamp":"2031-01-10T15:00:00Z","cwd":"/work/alpha","sessionId":"x","message":{"role":"user","content":"Add the login page"}}
+{"type":"assistant","uuid":"a1-a1","timestamp":"2031-01-10T15:01:00Z","message":{"role":"assistant","model":"claude-fable-5-2","content":[{"type":"text","text":"Working on it."}]}}
+{"type":"assistant","uuid":"a1-a2","timestamp":"2031-01-10T15:02:00Z","message":{"role":"assistant","model":"claude-fable-5-2","content":[{"type":"tool_use","name":"Edit","input":{"file_path":"/work/alpha/main.go"}}]}}
+{"type":"queue-operation","operation":"enqueue","timestamp":"2031-01-10T15:03:00Z","content":"Add the login page"}
+{"type":"api-request-blob","timestamp":"2031-01-10T15:03:10Z","blob":"{\"type\":\"user\",\"message\":{\"content\":\"Add the login page\"}}"}
+{"type":"user","uuid":"a1-t1","timestamp":"2031-01-10T15:03:20Z","message":{"role":"user","content":[{"type":"tool_result","tool_use_id":"t1","content":[{"type":"text","text":"ok"}]}]}}
+{"type":"user","uuid":"a1-m1","isMeta":true,"timestamp":"2031-01-10T15:03:30Z","message":{"role":"user","content":"Caveat: made-up"}}
+{"type":"assistant","uuid":"a1-l1","timestamp":"2031-01-10T15:05:00Z","isApiErrorMessage":true,"error":"rate_limit","apiErrorStatus":429,"apiError":"model_requires_usage_credits","apiErrorParams":{"rate_limit_info":{"status":"rejected","resetsAt":1925834400,"rateLimitType":"seven_day_overage_included"}},"message":{"role":"assistant","model":"<synthetic>","content":[{"type":"text","text":"You've reached your Fable limit. Switch to another model, or manage usage credits at https://example.test/usage, to continue."}]}}

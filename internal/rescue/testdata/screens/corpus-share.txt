@@ -1,0 +1,18 @@
+Last 30 days on this machine
+
+  Agent           Sessions   Usage limits   Cut off mid-task   Locked out
+  Claude Code 1         16      6 (Fable)                  7    37 h 50 m
+  Claude Code 2          1              0                  0            0
+  Codex                  2              1                  1     2 h 25 m
+
+  Claude Code 2 logs here start on Fri 10 Jan, so its figures cover 9 days.
+  Codex logs here start on Sun 5 Jan, so its figures cover 15 days.
+  Also seen: 1 short rate limit and 1 billing stop. Not counted above.
+  Still locked out: Claude Code 1 until Sun 26 Jan 17:30. Counted up to now.
+  Not read in this version: Hermes Agent and OpenCode.
+
+Hit a usage limit 7 times. 8 sessions were cut off mid-task.
+Locked out for 40 h 15 m in all. That includes nights: it runs from each stop to
+the reset time the agent gave, or to the next reply when one came sooner.
+
+Read from the session logs on this machine. Nothing was sent over the network.

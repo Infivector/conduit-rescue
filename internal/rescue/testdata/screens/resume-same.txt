@@ -1,0 +1,11 @@
+Continue this session in Codex
+
+  Agent     Codex
+  Folder    /work/delta1
+  Stopped   Wed 15 Jan 15:35
+
+Codex continues its own session. No handover is written.
+
+The command, to paste into a terminal yourself:
+
+  cd -- /work/delta1 && codex resume d1000000-0000-0000-0000-000000000001

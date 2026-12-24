@@ -1,0 +1,6 @@
+Cut off mid-task in the last 30 days, newest first
+
+  #  Key     Agent        Folder   Stopped           Resets
+  1  4gommd  Claude Code  unknown  Mon 20 Jan 14:30  20:30 today
+
+1 session has a folder that is gone or not known.

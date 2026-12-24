@@ -1,0 +1,207 @@
+[
+  {
+    "config_dir": ".claude",
+    "report": {
+      "agent": "claude-code",
+      "status": "counted",
+      "files": {
+        "listed": 16,
+        "first_pass": 10,
+        "second_pass": 5,
+        "sidechains": 0,
+        "skipped": 0
+      },
+      "odd_lines": 4,
+      "untimed": 1,
+      "limit_lines": 8,
+      "limit_lines_with_reset": 7,
+      "limits": [
+        {
+          "start": "2031-01-10T15:05:00Z",
+          "reset": "2031-01-10T18:00:00Z",
+          "window": "seven_day_overage_included",
+          "model": "fable",
+          "lines": 2,
+          "minutes_to_reset": 175,
+          "reply_before_reset": true
+        },
+        {
+          "start": "2031-01-12T17:00:00Z",
+          "reset": "2031-01-12T20:30:00Z",
+          "window": "seven_day_overage_included",
+          "model": "fable",
+          "lines": 1,
+          "minutes_to_reset": 210,
+          "reply_before_reset": true
+        },
+        {
+          "start": "2031-01-13T06:00:00Z",
+          "reset": "2031-01-13T08:00:00Z",
+          "window": "seven_day_overage_included",
+          "model": "fable",
+          "lines": 1,
+          "minutes_to_reset": 120,
+          "reply_before_reset": false
+        },
+        {
+          "start": "2031-01-14T08:05:00Z",
+          "reset": "2031-01-14T12:00:00Z",
+          "window": "seven_day_overage_included",
+          "model": "fable",
+          "lines": 1,
+          "minutes_to_reset": 235,
+          "reply_before_reset": false
+        },
+        {
+          "start": "2031-01-16T10:00:00Z",
+          "reset": "2031-01-16T15:30:00Z",
+          "window": "",
+          "model": "fable",
+          "lines": 1,
+          "minutes_to_reset": 330,
+          "reply_before_reset": false
+        },
+        {
+          "start": "2031-01-19T12:00:00Z",
+          "reset": "2031-01-26T12:00:00Z",
+          "window": "seven_day",
+          "model": "fable",
+          "lines": 2,
+          "minutes_to_reset": 10080,
+          "reply_before_reset": false
+        }
+      ],
+      "episodes": 6,
+      "lockout": {
+        "spans": 7,
+        "ended_early": 3,
+        "after_merging": 6,
+        "minutes": 2270,
+        "minutes_same_day": 830,
+        "minutes_message_day": 830
+      },
+      "cut_off": {
+        "cut_off": 7,
+        "picked_up": 3,
+        "never_picked_up": 4
+      },
+      "cut_off_sessions": [
+        {
+          "at": "2031-01-10T15:05:00Z",
+          "limit": 0,
+          "picked_up": false
+        },
+        {
+          "at": "2031-01-10T15:11:00Z",
+          "limit": 0,
+          "picked_up": true
+        },
+        {
+          "at": "2031-01-12T17:00:00Z",
+          "limit": 1,
+          "picked_up": false
+        },
+        {
+          "at": "2031-01-13T06:00:00Z",
+          "limit": 2,
+          "picked_up": true
+        },
+        {
+          "at": "2031-01-14T08:05:00Z",
+          "limit": 3,
+          "picked_up": true
+        },
+        {
+          "at": "2031-01-16T10:00:00Z",
+          "limit": 4,
+          "picked_up": false
+        },
+        {
+          "at": "2031-01-19T13:00:00Z",
+          "limit": 5,
+          "picked_up": false
+        }
+      ],
+      "other_errors": {
+        "billing": 1,
+        "other": 2,
+        "overload": 1,
+        "rate_limit": 1
+      }
+    },
+    "cut_off_sessions": [
+      {
+        "file": ".claude/projects/-work-alpha/a1000000-0000-0000-0000-000000000001.jsonl",
+        "session_ref": "a1000000-0000-0000-0000-000000000001",
+        "work_dir": "/work/alpha"
+      },
+      {
+        "file": ".claude/projects/-work-alpha/a1000000-0000-0000-0000-000000000002.jsonl",
+        "session_ref": "a1000000-0000-0000-0000-000000000002",
+        "work_dir": "/work/alpha"
+      },
+      {
+        "file": ".claude/projects/-work-beta/b1000000-0000-0000-0000-000000000001.jsonl",
+        "session_ref": "b1000000-0000-0000-0000-000000000001",
+        "work_dir": "/work/beta"
+      },
+      {
+        "file": ".claude/projects/-work-beta/b1000000-0000-0000-0000-000000000007.jsonl",
+        "session_ref": "b1000000-0000-0000-0000-000000000007",
+        "work_dir": "/work/beta"
+      },
+      {
+        "file": ".claude/projects/-work-alpha/a1000000-0000-0000-0000-000000000006.jsonl",
+        "session_ref": "a1000000-0000-0000-0000-000000000006",
+        "work_dir": "/work/alpha"
+      },
+      {
+        "file": ".claude/projects/-work-beta/b1000000-0000-0000-0000-000000000005.jsonl",
+        "session_ref": "b1000000-0000-0000-0000-000000000005",
+        "work_dir": "/work/beta"
+      },
+      {
+        "file": ".claude/projects/-work-beta/b1000000-0000-0000-0000-000000000004.jsonl",
+        "session_ref": "b1000000-0000-0000-0000-000000000004",
+        "work_dir": "/work/beta"
+      }
+    ]
+  },
+  {
+    "config_dir": ".claude-work",
+    "report": {
+      "agent": "claude-code",
+      "status": "counted",
+      "files": {
+        "listed": 1,
+        "first_pass": 0,
+        "second_pass": 1,
+        "sidechains": 0,
+        "skipped": 0
+      },
+      "odd_lines": 0,
+      "untimed": 0,
+      "limit_lines": 0,
+      "limit_lines_with_reset": 0,
+      "limits": [],
+      "episodes": 0,
+      "lockout": {
+        "spans": 0,
+        "ended_early": 0,
+        "after_merging": 0,
+        "minutes": 0,
+        "minutes_same_day": 0,
+        "minutes_message_day": 0
+      },
+      "cut_off": {
+        "cut_off": 0,
+        "picked_up": 0,
+        "never_picked_up": 0
+      },
+      "cut_off_sessions": [],
+      "other_errors": {},
+      "logs_start": "2031-01-10T15:30:00Z"
+    },
+    "cut_off_sessions": []
+  }
+]

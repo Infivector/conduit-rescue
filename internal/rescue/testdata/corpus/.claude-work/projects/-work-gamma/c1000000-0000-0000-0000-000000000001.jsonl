@@ -1,0 +1,2 @@
+{"type":"user","uuid":"g1-u1","timestamp":"2031-01-10T15:30:00Z","cwd":"/work/gamma","sessionId":"x","message":{"role":"user","content":"Other account"}}
+{"type":"assistant","uuid":"g1-a1","timestamp":"2031-01-10T16:00:00Z","message":{"role":"assistant","model":"claude-fable-5-2","content":[{"type":"text","text":"Other answer."}]}}

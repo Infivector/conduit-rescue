@@ -1,0 +1,4 @@
+{"type":"user","uuid":"a3-u1","timestamp":"2031-01-10T16:20:00Z","cwd":"/work/alpha","sessionId":"x","message":{"role":"user","content":"Read the notes"}}
+{"type":"queue-operation","operation":"dequeue","timestamp":"2031-01-10T16:21:00Z"}
+{"type":"user","uuid":"a3-t1","timestamp":"2031-01-10T16:22:00Z","message":{"role":"user","content":[{"type":"tool_result","tool_use_id":"t2","content":"notes"}]}}
+{"type":"assistant","uuid":"a3-a1","timestamp":"2031-01-10T16:30:00Z","message":{"role":"assistant","model":"claude-sonnet-5-5","content":[{"type":"text","text":"Here they are."}]}}

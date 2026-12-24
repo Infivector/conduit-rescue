@@ -1,0 +1,7 @@
+Would read, from the last 30 days on this machine:
+
+  Claude Code 1   16 session files
+  Claude Code 2   1 session file
+  Codex           4 session files
+
+Nothing was read. Run without --dry-run to count.

@@ -1,0 +1,2 @@
+{"type":"assistant","uuid":"b2-a1","timestamp":"2031-01-12T18:00:00Z","message":{"role":"assistant","model":"claude-fable-5-2","content":[{"type":"text","text":"Answer."}]}}
+{"type":"user","uuid":"b2-u1","timestamp":"2031-01-12T18:20:00Z","cwd":"/work/beta","sessionId":"x","message":{"role":"user","content":"Last message of the day"}}

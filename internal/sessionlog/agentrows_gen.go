@@ -1,0 +1,81 @@
+// Code generated from the agent declarations. DO NOT EDIT.
+
+package sessionlog
+
+var agentRows = []AgentRow{
+	{
+		ID:             "claude-code",
+		Name:           "Claude Code",
+		Public:         true,
+		Rescue:         true,
+		Binary:         "claude",
+		HandoverLabel:  "Claude Code",
+		HandoverTokens: 16000,
+		LimitText: &LimitText{
+			Kind:             "plan_window",
+			BillingBlocked:   []string{"credit balance is too low", "monthly spend limit", "spend limit", "enforced_spend_limit_reached", "payment required", "account suspended", "billing account suspended"},
+			Exhausted:        []string{"usage limit reached", "quota exceeded", "quota_exceeded"},
+			ExhaustedPattern: "you['\\x{2019}]ve (?:hit|reached) your(?: ([a-z0-9 ]+?))? limit",
+			ExhaustedCodes:   []string{"usage_limit_reached", "model_requires_usage_credits"},
+			RateLimited:      []string{"rate_limit", "rate limit", "too many requests"},
+		},
+		RefFormat: "uuid",
+	},
+	{
+		ID:             "codex",
+		Name:           "Codex",
+		Public:         true,
+		Rescue:         true,
+		Binary:         "codex",
+		HandoverLabel:  "Codex",
+		HandoverTokens: 16000,
+		LimitText: &LimitText{
+			Kind:           "credits_window",
+			BillingBlocked: []string{"out of credits", "no credits remaining", "insufficient_quota", "exceeded your current quota"},
+			Exhausted:      []string{"hit your usage limit", "usage limit reached", "usage_limit_reached"},
+			RateLimited:    []string{"rate limit exceeded", "rate limit reached", "rate_limit_exceeded", "ratelimitexceeded"},
+		},
+		RefFormat: "uuid",
+	},
+	{
+		ID:             "gemini",
+		Name:           "Gemini CLI",
+		Public:         true,
+		Binary:         "gemini",
+		HandoverLabel:  "Gemini CLI",
+		HandoverTokens: 16000,
+		LimitText: &LimitText{
+			Kind:        "error_class",
+			Exhausted:   []string{"terminalquotaerror", "quota_exhausted", "exhausted your daily quota", "exhausted your capacity"},
+			RateLimited: []string{"retryablequotaerror", "rate_limit_exceeded", "please retry in", "suggested retry after"},
+		},
+		RefFormat: "uuid",
+	},
+	{
+		ID:             "hermes",
+		Name:           "Hermes Agent",
+		Public:         true,
+		Rescue:         true,
+		Binary:         "hermes",
+		HandoverLabel:  "Hermes Agent",
+		HandoverTokens: 16000,
+		RefFormat:      "stamp_hex",
+	},
+	{
+		ID:             "opencode",
+		Name:           "OpenCode",
+		Public:         true,
+		Rescue:         true,
+		Binary:         "opencode",
+		HandoverEnv:    "OPENCODE_CONFIG_CONTENT",
+		HandoverLabel:  "OpenCode",
+		HandoverTokens: 16000,
+		LimitText: &LimitText{
+			Kind:               "rate_limit_only",
+			RateLimited:        []string{"too many requests", "ratelimit", "rate_limit", "rate limit"},
+			RateLimitedPattern: "\"?status\"?\\s*[:=]\\s*\"?429\\b",
+			NotLimit:           []string{"insufficient_quota", "exceeded your current quota", "overloaded"},
+		},
+		RefFormat: "ses_token",
+	},
+}

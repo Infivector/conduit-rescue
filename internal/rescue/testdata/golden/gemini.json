@@ -1,0 +1,61 @@
+[
+  {
+    "config_dir": ".gemini",
+    "report": {
+      "agent": "gemini",
+      "status": "counted",
+      "files": {
+        "listed": 2,
+        "first_pass": 1,
+        "second_pass": 1,
+        "sidechains": 0,
+        "skipped": 0
+      },
+      "odd_lines": 1,
+      "untimed": 0,
+      "limit_lines": 1,
+      "limit_lines_with_reset": 0,
+      "limits": [
+        {
+          "start": "2031-01-17T10:05:00Z",
+          "reset": null,
+          "window": "",
+          "model": "",
+          "lines": 1,
+          "minutes_to_reset": null,
+          "reply_before_reset": null
+        }
+      ],
+      "episodes": 1,
+      "lockout": {
+        "spans": 0,
+        "ended_early": 0,
+        "after_merging": 0,
+        "minutes": 0,
+        "minutes_same_day": 0,
+        "minutes_message_day": 0
+      },
+      "cut_off": {
+        "cut_off": 1,
+        "picked_up": 0,
+        "never_picked_up": 1
+      },
+      "cut_off_sessions": [
+        {
+          "at": "2031-01-17T10:05:00Z",
+          "limit": 0,
+          "picked_up": false
+        }
+      ],
+      "other_errors": {},
+      "logs_start": "2031-01-17T10:05:00Z"
+    },
+    "cut_off_sessions": [
+      {
+        "file": ".gemini/tmp/eps-proj/chats/session-2031-01-17T10-00-e1.json",
+        "session_ref": "e1000000-0000-0000-0000-000000000001",
+        "work_dir": "/work/eps"
+      }
+    ]
+  }
+]

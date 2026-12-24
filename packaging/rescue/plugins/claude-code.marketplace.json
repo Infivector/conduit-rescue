@@ -1,0 +1,14 @@
+{
+  "name": "conduit-rescue",
+  "owner": {
+    "name": "Infivector"
+  },
+  "description": "Shows the usage limits and the locked out time of the last 30 days, read from the session logs on this machine, then continues a task a limit cut off in the same agent or another one. Runs the conduit-rescue command on this machine, which sends nothing over the network.",
+  "plugins": [
+    {
+      "name": "conduit-rescue",
+      "source": "./packaging/rescue/plugins/claude-code",
+      "description": "Shows the usage limits and the locked out time of the last 30 days, read from the session logs on this machine, then continues a task a limit cut off in the same agent or another one. Runs the conduit-rescue command on this machine, which sends nothing over the network."
+    }
+  ]
+}

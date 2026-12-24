@@ -1,0 +1,6 @@
+{"timestamp":"2031-01-15T10:00:00Z","type":"session_meta","payload":{"id":"d1000000-0000-0000-0000-000000000001","cwd":"/work/delta1","originator":"codex_cli_rs"}}
+{"timestamp":"2031-01-15T10:00:01Z","type":"turn_context","payload":{"model":"gpt-x"}}
+{"timestamp":"2031-01-15T10:01:00Z","type":"event_msg","payload":{"type":"item_completed","item":{"type":"UserMessage","content":[{"type":"text","text":"Add the endpoint"}]}}}
+{"timestamp":"2031-01-15T10:02:00Z","type":"event_msg","payload":{"type":"item_completed","item":{"type":"AgentMessage","content":[{"type":"text","text":"On it."}]}}}
+{"timestamp":"2031-01-15T10:04:00Z","type":"event_msg","payload":{"type":"token_count","rate_limits":{"primary":{"used_percent":100.0,"window_minutes":300},"secondary":{"used_percent":20},"rate_limit_reached_type":"primary"}}}
+{"timestamp": "2031-01-15T10:05:00Z", "type": "event_msg", "payload": {"type": "error", "message": "You've hit your usage limit. Try again in 3 hours.", "codex_error_info": "usage_limit_exceeded"}}

@@ -1,5 +1,9 @@
 # conduit-rescue
 
+[![CI](https://github.com/Infivector/conduit-rescue/actions/workflows/ci.yml/badge.svg)](https://github.com/Infivector/conduit-rescue/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/conduit-rescue)](https://www.npmjs.com/package/conduit-rescue)
+[![Licence](https://img.shields.io/badge/licence-Apache--2.0-blue)](LICENSE)
+
 See how many hours usage limits cost you in Claude Code and Codex, and continue a cut-off
 task in the same agent or another one.
 
@@ -286,6 +290,7 @@ make it fail instead.
 
 This repository is a copy of the command's source, made from the Conduit source at each
 release. Changes are made there and copied here, so pull requests here are not merged.
+`CONTRIBUTING.md` says how to report a problem and `SECURITY.md` how to report a vulnerability.
 
 ## Licence
 

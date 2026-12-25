@@ -1,0 +1,40 @@
+name: Bug report
+description: Something the command did wrong
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not paste session logs, prompts, tokens or other secrets.
+        For a security problem, do not open an issue. Report it in private at
+        https://github.com/Infivector/conduit-rescue/security/advisories/new
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The output of `conduit-rescue --version`
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: macOS 15 on Apple silicon, or Ubuntu 24.04 on x86_64
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and its version
+      placeholder: Claude Code 2.1.318, or Codex 0.165.0
+  - type: textarea
+    id: ran
+    attributes:
+      label: What you ran
+    validations:
+      required: true
+  - type: textarea
+    id: saw
+    attributes:
+      label: What you saw and what you expected
+    validations:
+      required: true

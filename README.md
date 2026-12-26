@@ -4,15 +4,38 @@
 [![npm](https://img.shields.io/npm/v/conduit-rescue)](https://www.npmjs.com/package/conduit-rescue)
 [![Licence](https://img.shields.io/badge/licence-Apache--2.0-blue)](LICENSE)
 
-See how many hours usage limits cost you in Claude Code and Codex, and continue a cut-off
-task in the same agent or another one.
+Hit a usage limit in Claude Code or Codex? Continue the task in another agent, or in the
+same one after the reset. It also shows how many hours usage limits cost you.
+
+```
+npx conduit-rescue list                    # the sessions a limit cut off
+npx conduit-rescue resume 1 --to codex     # continue the first one in Codex
+npx conduit-rescue resume 1                # continue it in the agent it began in
+```
+
+`list` reads the session logs the agents already keep on your computer. It shows when each
+session stopped and when its limit resets. If the reset is close, waiting is often the
+better choice.
+
+`resume` takes a session's number or key from `list`. It shows the exact command and asks
+before it starts anything. In another agent it first writes a handover file with your last
+request, the files git shows as changed and a record of the conversation, and the other
+agent starts in the session's folder. In the same agent it continues the agent's own
+session.
+
+You can continue in Claude Code, Codex, OpenCode or Hermes Agent.
+
+It links none of Go's network packages, needs no account and sends nothing over the network.
+The agent you continue in reads the handover, so that text goes to that agent's provider.
+The screen says this before you answer. It runs on macOS and Linux.
+
+## See what usage limits cost you
 
 ```
 npx conduit-rescue
 ```
 
-It reads the session logs the agents already keep on your computer and prints one screen
-for the last 30 days. This is the screen for a set of made-up logs:
+It prints one screen for the last 30 days. This is the screen for a set of made-up logs:
 
 ```
 Last 30 days on this machine
@@ -38,11 +61,6 @@ Switch agents mid-task without the terminal: Conduit,
 infivector.com/products/conduit
 ```
 
-It links none of Go's network packages, needs no account and sends nothing over the network.
-It runs on macOS and Linux.
-
-## What it shows
-
 - **Sessions.** The sessions each agent's logs hold for the period.
 - **Usage limits.** How many times the agent recorded that you had reached a usage limit,
   with the model the limit named when it named one.
@@ -61,26 +79,12 @@ The lines under the table say what the figures leave out:
 `--days N` changes the period. `--json` prints the same figures for scripts. `--share`
 prints the screen as plain text to post, with counts only.
 
-## Continue a cut-off session
+## More on continuing a session
 
-```
-npx conduit-rescue list                    # the sessions a limit cut off
-npx conduit-rescue resume 1 --to codex     # continue the first one in Codex
-npx conduit-rescue resume 1                # continue it in the agent it began in
-```
-
-`list` shows when each session stopped and when its limit resets. If the reset is close,
-waiting is often the better choice.
-
-`resume` takes a session's number or key from `list`. It shows the exact command and asks
-before it starts anything. In the same agent it continues the agent's own session. In
-another agent it first writes a handover file with a record of the conversation.
-Add `--dry-run` to see what it would read, write and run: it reads the session logs to find
-the session and writes and runs nothing. Add `--print` to get everything ready and see the
-command to paste, with no agent started. For another agent that still writes the handover
-file, deletes handover files older than 7 days and reads git.
-
-You can continue in Claude Code, Codex, OpenCode or Hermes Agent.
+Add `--dry-run` to see what `resume` would read, write and run: it reads the session logs
+to find the session and writes and runs nothing. Add `--print` to get everything ready and
+see the command to paste, with no agent started. For another agent that still writes the
+handover file, deletes handover files older than 7 days and reads git.
 
 ## What it does with your data
 
